@@ -1,4 +1,4 @@
-## Create a GitHub release
+## 1. Create a GitHub release
 
 1. Sync `main` hotfixes to `dev` and create a new release branch from `dev`:
 
@@ -27,7 +27,7 @@
 8. Create a tag on `main` with the version number (e.g. v0.2.0)
 9. Create a release on GitHub with the tag and generate release notes from the PRs
 
-## Publish to npm
+## 2. Publish to npm
 
 
 1. Get latest main, build and publish
